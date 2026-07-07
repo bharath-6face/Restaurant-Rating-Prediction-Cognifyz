@@ -1,0 +1,70 @@
+🛠 Technologies Used
+Python
+Jupyter Notebook
+VS Code
+Git & GitHub
+📚 Python Libraries
+Pandas
+NumPy
+Matplotlib
+Seaborn
+Scikit-learn
+XGBoost
+📊 Data Analysis
+Data Collection
+Data Exploration
+Data Cleaning
+Missing Value Analysis
+Duplicate Removal
+Data Type Conversion
+Descriptive Statistics
+Exploratory Data Analysis (EDA)
+Geospatial Analysis
+⚙️ Feature Engineering
+Feature Creation
+Label Encoding
+Boolean Encoding
+String Feature Extraction
+Restaurant Name Length
+Address Length
+Table Booking Encoding
+Online Delivery Encoding
+📈 Data Visualization
+Histogram
+Bar Chart
+Scatter Plot
+Box Plot
+Pie Chart
+Correlation Heatmap
+Feature Importance Plot
+Model Comparison Chart
+🤖 Machine Learning
+Regression Models
+Linear Regression
+Decision Tree Regressor
+Random Forest Regressor
+Gradient Boosting Regressor
+XGBoost Regressor
+🎯 Model Evaluation
+Train-Test Split
+Mean Absolute Error (MAE)
+Mean Squared Error (MSE)
+Root Mean Squared Error (RMSE)
+R² Score
+🚀 Advanced Machine Learning
+Hyperparameter Tuning
+RandomizedSearchCV
+Cross Validation
+Feature Importance Analysis
+Model Comparison
+📌 Business Analysis
+Customer Preference Analysis
+Cuisine Analysis
+Price Range Analysis
+Table Booking Analysis
+Online Delivery Analysis
+Restaurant Rating Analysis
+💻 Development Tools
+VS Code
+Jupyter Notebook
+GitHub
